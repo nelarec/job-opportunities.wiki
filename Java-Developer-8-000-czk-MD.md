@@ -11,3 +11,5 @@ AWS
 
 full remote
 MD 8 000 czk
+
+salalalala
